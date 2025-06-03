@@ -1,3 +1,6 @@
+
+![A pair of black military sunglasses with thermal vision](https://github.com/user-attachments/assets/e9fea345-f7ab-4bec-a9e6-1c74639370a4)
+![Heinrich Thermal glasses](https://github.com/user-attachments/assets/30877590-f1b5-49a2-ac7c-78ebad7314c9)
 # Vollnerium Enhanced Vision System™ (Model V-360 Mk.II)
 
 ## Executive Summary User Manual – Professional Edition
